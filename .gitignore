@@ -1,0 +1,20 @@
+# Java builds
+backend/target/
+admin-backend/target/
+utils/target/
+*.class
+*.jar
+*.iml
+.idea/
+
+# Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+admin-frontend/node_modules/
+admin-frontend/dist/
+admin-frontend/.angular/
+
+# System
+.DS_Store
+*.env
