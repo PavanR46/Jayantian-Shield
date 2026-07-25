@@ -1,5 +1,5 @@
 # Jayantian Shield
-Campus Emergency Response System — Kristu Jayanti College
+Campus Emergency Response System
 
 ## Project Structure
 - /backend        → User backend (Java, Vert.x, MongoDB)
